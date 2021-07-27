@@ -11,5 +11,5 @@ make -j8
 ```
 执行
 ```
-./ffprobe -show_frames "webrtc://172.18.22.204/live/test" -api "http://172.18.22.204:8080/rtc/v1/play/" "
+./ffprobe -show_frames "webrtc://172.18.22.204/live/test" -api "http://172.18.22.204:8080/rtc/v1/play/"
 ```
