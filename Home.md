@@ -1,5 +1,5 @@
 ffmpeg支持webrtc直播拉流
-### 编译
+## 编译
 ```
 git checkout webrtc-stream
 ./configure --enable-static --enable-pic\         
@@ -10,9 +10,17 @@ git checkout webrtc-stream
         --disable-doc
 make -j8
 ```
+## 使用
 ### 播放
 ```
 ./ffplay "webrtc://172.18.22.204/live/testyxf" -api "http://172.18.22.204:8080/rtc/v1/play/"
 ```
 ### 查看视频信息
+```
 ./ffprobe_g "webrtc://5664.liveplay.myqcloud.com/live/5664_harchar1" -api "http://webrtc.liveplay.myqcloud.com/webrtc/v1/pullstream"
+```
+## TODO
+[] DTLS
+[] H265
+[] OPUS
+[] rtcp
