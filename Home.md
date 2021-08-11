@@ -1,5 +1,5 @@
 ffmpeg支持webrtc直播拉流
-编译
+### 编译
 ```
 git checkout webrtc-stream
 ./configure --enable-static --enable-pic\         
@@ -10,7 +10,7 @@ git checkout webrtc-stream
         --disable-doc
 make -j8
 ```
-执行
+### 执行
 ```
 ./ffprobe -show_frames "webrtc://172.18.22.204/live/test" -api "http://172.18.22.204:8080/rtc/v1/play/"
 ```
