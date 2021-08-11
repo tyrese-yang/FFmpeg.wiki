@@ -10,7 +10,9 @@ git checkout webrtc-stream
         --disable-doc
 make -j8
 ```
-### 执行
+### 播放
 ```
-./ffprobe -show_frames "webrtc://172.18.22.204/live/test" -api "http://172.18.22.204:8080/rtc/v1/play/"
+./ffplay "webrtc://172.18.22.204/live/testyxf" -api "http://172.18.22.204:8080/rtc/v1/play/"
 ```
+### 查看视频信息
+./ffprobe_g "webrtc://5664.liveplay.myqcloud.com/live/5664_harchar1" -api "http://webrtc.liveplay.myqcloud.com/webrtc/v1/pullstream"
