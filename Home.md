@@ -22,5 +22,5 @@ make -j8
 ## TODO
 - [ ] DTLS
 - [ ] H265
-- [ ] OPUS
+- [ ] Opus
 - [ ] rtcp
